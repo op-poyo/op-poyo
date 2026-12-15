@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 340" width="840" height="340" role="img" aria-label="Skills connection graph">
   <defs>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="0.8" fill="#D5CBB9" opacity="0.55" />
+      <circle cx="2" cy="2" r="0.8" fill="#C9BEA9" opacity="0.55" />
     </pattern>
   </defs>
 
-  <rect x="0.5" y="0.5" width="839" height="339" rx="12" fill="#F5F1E8" stroke="#DDD4C5" />
+  <rect x="0.5" y="0.5" width="839" height="339" rx="12" fill="#EFE9DC" stroke="#D8CEBC" />
   <rect x="1" y="1" width="838" height="338" rx="11.5" fill="url(#grid)" />
 
   <text x="24" y="30" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.4" fill="#8A7A68">SKILLS GRAPH</text>
@@ -64,14 +64,14 @@
   </g>
 
   <!-- Core Hub Nodes -->
-  <g fill="#4F6E4E" stroke="#F5F1E8" stroke-width="2">
+  <g fill="#4F6E4E" stroke="#EFE9DC" stroke-width="2">
     <circle cx="245" cy="168" r="8.5" />
     <circle cx="445" cy="158" r="8.5" />
     <circle cx="652" cy="174" r="8.5" />
   </g>
 
   <!-- Satellite Nodes -->
-  <g fill="#8A6A4F" stroke="#F5F1E8" stroke-width="1.6">
+  <g fill="#8A6A4F" stroke="#EFE9DC" stroke-width="1.6">
     <circle cx="118" cy="88" r="5" />
     <circle cx="96" cy="176" r="5" />
     <circle cx="232" cy="74" r="5.5" />

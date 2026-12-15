@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 160" width="840" height="160" role="img" aria-label="Nathan Xu (@op-poyo) — AI and Machine Learning">
   <defs>
     <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="0.9" fill="#D4C9B8" opacity="0.65" />
+      <circle cx="2" cy="2" r="0.9" fill="#C9BEA9" opacity="0.65" />
     </pattern>
   </defs>
-  <rect x="0.5" y="0.5" width="839" height="159" rx="12" fill="#F5F1E8" stroke="#DDD4C5" />
+  <rect x="0.5" y="0.5" width="839" height="159" rx="12" fill="#EFE9DC" stroke="#D8CEBC" />
   <rect x="1" y="1" width="838" height="158" rx="11.5" fill="url(#dots)" />
 
   <!-- Subtle minimal tea-leaf / node emblem on the right -->
