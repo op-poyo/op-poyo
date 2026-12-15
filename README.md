@@ -4,15 +4,11 @@
   <img alt="Nathan Xu (@op-poyo) — AI and Machine Learning" src="assets/banner-light.svg" width="100%">
 </picture>
 
-<br>
-
-Building AI &amp; machine learning systems from scratch — game-playing agents, neural networks, computer vision, and small tools I actually use.
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="koi/koi-dark.gif">
     <source media="(prefers-color-scheme: light)" srcset="koi/koi-light.gif">
-    <img alt="Tea koi grown from GitHub activity" src="koi/koi-light.gif" width="100%">
+    <img alt="Tea koi swimming in a pond, grown from GitHub activity" src="koi/koi-light.gif" width="460">
   </picture>
 </p>
 

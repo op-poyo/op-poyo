@@ -23,7 +23,7 @@ jobs:
       - uses: yalongwastaken/git-koi@v1
         with:
           body: tea
-          size: 768x256
+          size: 480x256
           scale: 1
           output-dir: koi
           readme-path: README.md
