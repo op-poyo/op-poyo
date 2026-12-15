@@ -12,11 +12,6 @@
   </picture>
 </p>
 
-<p align="center"><sub>
-<!-- koi-line:start -->
-<!-- koi-line:end -->
-</sub></p>
-
 ### Featured
 
 | Project | What it does | Stack |
