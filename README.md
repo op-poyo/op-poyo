@@ -5,6 +5,12 @@
 </picture>
 
 <p align="center">
+  <a href="https://op-poyo.github.io"><strong>op-poyo.github.io</strong></a> ·
+  <a href="https://linkedin.com/in/nathan-xu-">LinkedIn</a> ·
+  <a href="mailto:nathan.xu.26@ucl.ac.uk">Email</a>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="koi/koi-dark.gif">
     <source media="(prefers-color-scheme: light)" srcset="koi/koi-light.gif">
